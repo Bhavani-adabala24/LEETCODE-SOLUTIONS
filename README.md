@@ -11,6 +11,7 @@
 | [2413-smallest-even-multiple](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2413-smallest-even-multiple) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+| [3360-stone-removal-game](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3360-stone-removal-game) |
 ## Two Pointers
 |  |
 | ------- |
@@ -144,6 +145,7 @@
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3360-stone-removal-game](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3360-stone-removal-game) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
