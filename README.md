@@ -7,6 +7,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0007-reverse-integer) |
 | [0070-climbing-stairs](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0070-climbing-stairs) |
+| [0168-excel-sheet-column-title](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0168-excel-sheet-column-title) |
 | [0509-fibonacci-number](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0877-stone-game) |
 | [2396-strictly-palindromic-number](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2396-strictly-palindromic-number) |
@@ -92,6 +93,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0020-valid-parentheses) |
+| [0168-excel-sheet-column-title](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0168-excel-sheet-column-title) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3210-find-the-encrypted-string](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3210-find-the-encrypted-string) |
