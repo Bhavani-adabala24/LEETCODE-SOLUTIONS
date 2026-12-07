@@ -10,6 +10,7 @@
 | [0168-excel-sheet-column-title](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0168-excel-sheet-column-title) |
 | [0509-fibonacci-number](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0877-stone-game) |
+| [1837-sum-of-digits-in-base-k](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1837-sum-of-digits-in-base-k) |
 | [2396-strictly-palindromic-number](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2413-smallest-even-multiple) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
