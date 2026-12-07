@@ -13,6 +13,7 @@
 | [1837-sum-of-digits-in-base-k](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1837-sum-of-digits-in-base-k) |
 | [2396-strictly-palindromic-number](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2413-smallest-even-multiple) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [3360-stone-removal-game](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3360-stone-removal-game) |
@@ -47,6 +48,7 @@
 | [1018-binary-prefix-divisible-by-5](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1267-count-servers-that-communicate](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1267-count-servers-that-communicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2644-find-the-maximum-divisibility-score](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2644-find-the-maximum-divisibility-score) |
 ## Dynamic Programming
@@ -75,6 +77,7 @@
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0073-set-matrix-zeroes) |
 | [0229-majority-element-ii](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0229-majority-element-ii) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Sorting
 |  |
 | ------- |
@@ -86,6 +89,7 @@
 | ------- |
 | [0229-majority-element-ii](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0229-majority-element-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1267-count-servers-that-communicate) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
