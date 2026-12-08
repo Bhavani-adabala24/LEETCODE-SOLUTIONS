@@ -48,6 +48,7 @@
 | [1018-binary-prefix-divisible-by-5](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1267-count-servers-that-communicate](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1267-count-servers-that-communicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2256-minimum-average-difference](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2256-minimum-average-difference) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2644-find-the-maximum-divisibility-score](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2644-find-the-maximum-divisibility-score) |
@@ -172,4 +173,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0509-fibonacci-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
