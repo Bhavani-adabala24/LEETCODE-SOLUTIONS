@@ -8,6 +8,7 @@
 | [0007-reverse-integer](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0007-reverse-integer) |
 | [0070-climbing-stairs](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0168-excel-sheet-column-title) |
+| [0504-base-7](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0877-stone-game) |
 | [1837-sum-of-digits-in-base-k](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1837-sum-of-digits-in-base-k) |
@@ -104,6 +105,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0020-valid-parentheses) |
 | [0168-excel-sheet-column-title](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0168-excel-sheet-column-title) |
+| [0504-base-7](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0504-base-7) |
 | [1844-replace-all-digits-with-characters](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1844-replace-all-digits-with-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
