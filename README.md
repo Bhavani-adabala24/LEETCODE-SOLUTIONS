@@ -43,6 +43,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0229-majority-element-ii](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0287-find-the-duplicate-number) |
+| [0414-third-maximum-number](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0414-third-maximum-number) |
 | [0506-relative-ranks](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0506-relative-ranks) |
 | [0877-stone-game](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0877-stone-game) |
 | [0896-monotonic-array](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0896-monotonic-array) |
@@ -85,6 +86,7 @@
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0229-majority-element-ii) |
+| [0414-third-maximum-number](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0414-third-maximum-number) |
 | [0506-relative-ranks](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0506-relative-ranks) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Counting
