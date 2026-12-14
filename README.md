@@ -53,6 +53,7 @@
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2644-find-the-maximum-divisibility-score](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2644-find-the-maximum-divisibility-score) |
+| [3833-count-dominant-indices](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3833-count-dominant-indices) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -179,4 +180,8 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2256-minimum-average-difference) |
+## Enumeration
+|  |
+| ------- |
+| [3833-count-dominant-indices](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3833-count-dominant-indices) |
 <!---LeetCode Topics End-->
