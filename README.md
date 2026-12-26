@@ -60,6 +60,7 @@
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2644-find-the-maximum-divisibility-score](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2644-find-the-maximum-divisibility-score) |
 | [3833-count-dominant-indices](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3833-count-dominant-indices) |
+| [3842-toggle-light-bulbs](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -87,6 +88,7 @@
 | [0073-set-matrix-zeroes](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0073-set-matrix-zeroes) |
 | [0229-majority-element-ii](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0229-majority-element-ii) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+| [3842-toggle-light-bulbs](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -94,6 +96,7 @@
 | [0414-third-maximum-number](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0414-third-maximum-number) |
 | [0506-relative-ranks](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0506-relative-ranks) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3842-toggle-light-bulbs](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -174,6 +177,7 @@
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
