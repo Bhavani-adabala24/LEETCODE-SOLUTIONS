@@ -18,6 +18,7 @@
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [3360-stone-removal-game](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -119,6 +120,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3210-find-the-encrypted-string](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3210-find-the-encrypted-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -178,6 +180,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3894-traffic-signal-color) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
