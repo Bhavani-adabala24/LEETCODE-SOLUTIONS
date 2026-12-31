@@ -207,4 +207,8 @@
 | ------- |
 | [0078-subsets](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0090-subsets-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
