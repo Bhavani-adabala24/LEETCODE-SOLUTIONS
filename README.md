@@ -88,6 +88,7 @@
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0073-set-matrix-zeroes) |
 | [0229-majority-element-ii](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0229-majority-element-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1796-second-largest-digit-in-a-string) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3842-toggle-light-bulbs](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -114,6 +115,7 @@
 | [0020-valid-parentheses](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0020-valid-parentheses) |
 | [0168-excel-sheet-column-title](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0168-excel-sheet-column-title) |
 | [0504-base-7](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/0504-base-7) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Bhavani-adabala24/LEETCODE-SOLUTIONS/tree/master/2243-calculate-digit-sum-of-a-string) |
